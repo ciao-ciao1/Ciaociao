@@ -1,0 +1,27 @@
+{
+  "atmosphere": [
+    "/images/store.webp",
+    "/images/arch.webp",
+    "/images/int1.webp",
+    "/images/int2.webp",
+    "/images/int3.webp",
+    "/images/int4.webp"
+  ],
+  "food": [
+    "/images/pizza.webp",
+    "/images/burger.webp",
+    "/images/fajita.webp",
+    "/images/pesto.webp",
+    "/images/baked.webp",
+    "/images/quesa.webp",
+    "/images/steak.webp",
+    "/images/pasta.webp",
+    "/images/cake.webp"
+  ],
+  "drinks": [
+    "/images/moji.webp",
+    "/images/cold.webp"
+  ],
+  "birthdays": [],
+  "engagements": []
+}

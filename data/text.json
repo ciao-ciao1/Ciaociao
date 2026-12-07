@@ -1,0 +1,184 @@
+{
+  "home": {
+    "h1": {
+      "en": "Gathering is better\nat Ciao Ciao",
+      "ar": "اللمة أحلى\nفي تشاو تشاو"
+    },
+    "hs": {
+      "en": "Food, drinks and unforgettable celebrations in Masr El-Gedida. Open every day, 8 AM until 5 AM.",
+      "ar": "أكل ومشروبات واحتفالات لا تُنسى في مصر الجديدة. نفتح يوميًا من ٨ صباحًا حتى ٥ فجرًا."
+    },
+    "c1": {
+      "en": "Explore Our Menu",
+      "ar": "استكشف المنيو"
+    },
+    "c2": {
+      "en": "Book Your Event",
+      "ar": "احجز مناسبتك"
+    },
+    "c3": {
+      "en": "Contact Us",
+      "ar": "تواصل معنا"
+    },
+    "rate": {
+      "en": "Rate us 5 ★ on Google",
+      "ar": "قيّمنا ٥ نجوم على جوجل ★"
+    }
+  },
+  "about": {
+    "abh": {
+      "en": "A table for every mood",
+      "ar": "مائدة لكل مزاج"
+    },
+    "abp": {
+      "en": "From hot soups and pizza to grilled dishes, fresh juices and coffee, Ciao Ciao is a place to eat, sip and stay a while — on an outdoor terrace that stays lit and lively late into the night.",
+      "ar": "من الشوربة الساخنة والبيتزا إلى المشويات والعصائر الطازجة والقهوة، تشاو تشاو مكان تأكل فيه وتستمتع وتطيل الجلسة — على تراس خارجي مضاء ومليء بالحياة حتى ساعات متأخرة من الليل."
+    },
+    "open": {
+      "en": "Open every day, 8 AM – 5 AM",
+      "ar": "مفتوح يوميًا من ٨ صباحًا حتى ٥ فجرًا"
+    },
+    "p1h": {
+      "en": "Food",
+      "ar": "الطعام"
+    },
+    "p1": {
+      "en": "Soups, appetizers, salads, sandwiches, pizza, chicken, meat and seafood dishes.",
+      "ar": "شوربة ومقبلات وسلطات وسندوتشات وبيتزا وأطباق دجاج ولحوم ومأكولات بحرية."
+    },
+    "p2h": {
+      "en": "Drinks",
+      "ar": "المشروبات"
+    },
+    "p2": {
+      "en": "Smoothies, fresh juices, cocktails, soft drinks, hot drinks and coffee.",
+      "ar": "سموزي وعصائر فريش وكوكتيلات ومشروبات غازية ومشروبات ساخنة وقهوة."
+    },
+    "p3h": {
+      "en": "Celebrations",
+      "ar": "المناسبات"
+    },
+    "p3": {
+      "en": "Birthdays, engagements and private gatherings, hosted with care.",
+      "ar": "أعياد ميلاد وخطوبات ولمّات خاصة نستضيفها بعناية."
+    }
+  },
+  "menu": {
+    "mnh": {
+      "en": "Turn the pages",
+      "ar": "قلّب الصفحات"
+    },
+    "mnp": {
+      "en": "Every item and price, exactly as in our printed menu.",
+      "ar": "كل الأصناف والأسعار كما هي تمامًا في المنيو المطبوع."
+    },
+    "tf": {
+      "en": "Food",
+      "ar": "الطعام"
+    },
+    "td": {
+      "en": "Drinks",
+      "ar": "المشروبات"
+    },
+    "mnn": {
+      "en": "Tap a page to enlarge it. 12% service is added to drinks.",
+      "ar": "اضغط على الصفحة لتكبيرها. تُضاف خدمة ١٢٪ على المشروبات."
+    }
+  },
+  "events": {
+    "evh": {
+      "en": "Celebrate with us",
+      "ar": "احتفل معنا"
+    },
+    "evp": {
+      "en": "Birthdays, engagements and private gatherings. Share your idea and we’ll let you know what’s possible.",
+      "ar": "أعياد ميلاد وخطوبات ولمّات خاصة. شاركنا فكرتك ونخبرك بما هو متاح."
+    },
+    "bdh": {
+      "en": "Birthday celebrations",
+      "ar": "احتفالات أعياد الميلاد"
+    },
+    "bdp": {
+      "en": "Gather friends and family around the table for a day to remember.",
+      "ar": "اجمع الأهل والأصدقاء حول المائدة ليومٍ لا يُنسى."
+    },
+    "enh": {
+      "en": "Engagement celebrations",
+      "ar": "احتفالات الخطوبة"
+    },
+    "enp": {
+      "en": "A warm, welcoming setting for one of life’s happiest moments.",
+      "ar": "أجواء دافئة ومرحّبة لواحدة من أجمل لحظات العمر."
+    },
+    "evc": {
+      "en": "Book Your Celebration",
+      "ar": "احجز احتفالك"
+    }
+  },
+  "gallery": {
+    "gah": {
+      "en": "Moments at Ciao Ciao",
+      "ar": "لحظات في تشاو تشاو"
+    },
+    "g1": {
+      "en": "Atmosphere",
+      "ar": "الأجواء"
+    },
+    "g2": {
+      "en": "Food",
+      "ar": "الطعام"
+    },
+    "g3": {
+      "en": "Drinks",
+      "ar": "المشروبات"
+    },
+    "g4": {
+      "en": "Birthdays",
+      "ar": "أعياد الميلاد"
+    },
+    "g5": {
+      "en": "Engagements",
+      "ar": "الخطوبة"
+    },
+    "phb": {
+      "en": "Photos from past birthday celebrations will be added here.",
+      "ar": "ستُضاف هنا صور من احتفالات أعياد الميلاد السابقة."
+    },
+    "phe": {
+      "en": "Photos from past engagement celebrations will be added here.",
+      "ar": "ستُضاف هنا صور من احتفالات الخطوبة السابقة."
+    }
+  },
+  "contact": {
+    "cth": {
+      "en": "Visit & contact",
+      "ar": "زورونا وتواصلوا"
+    },
+    "ad": {
+      "en": "Ibn Sandar Square, opposite Banque Misr, Masr El-Gedida",
+      "ar": "ميدان ابن سندر، مقابل بنك مصر، مصر الجديدة"
+    },
+    "hr": {
+      "en": "Every day: 8:00 AM – 5:00 AM (the next morning)",
+      "ar": "يوميًا: من ٨:٠٠ صباحًا حتى ٥:٠٠ فجرًا (صباح اليوم التالي)"
+    },
+    "rh": {
+      "en": "Enjoyed your visit?",
+      "ar": "استمتعت بزيارتك؟"
+    },
+    "rp": {
+      "en": "Tap below and leave us a 5-star review on Google. It takes less than a minute.",
+      "ar": "اضغط على الزر واترك لنا تقييم ٥ نجوم على جوجل. لن يستغرق الأمر أكثر من دقيقة."
+    },
+    "rb": {
+      "en": "Rate us 5 stars on Google",
+      "ar": "قيّمنا ٥ نجوم على جوجل"
+    }
+  },
+  "footer": {
+    "fd": {
+      "en": "Food, drinks and celebrations in Masr El-Gedida.",
+      "ar": "أكل ومشروبات ومناسبات في مصر الجديدة."
+    }
+  }
+}

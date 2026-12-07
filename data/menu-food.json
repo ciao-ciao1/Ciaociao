@@ -1,0 +1,39 @@
+{
+  "pages": [
+    {
+      "image": "/images/food-menu-1.webp",
+      "name_en": "Soups",
+      "name_ar": "الشوربة"
+    },
+    {
+      "image": "/images/food-menu-2.webp",
+      "name_en": "Appetizers",
+      "name_ar": "المقبلات"
+    },
+    {
+      "image": "/images/food-menu-3.webp",
+      "name_en": "Salads",
+      "name_ar": "السلطات"
+    },
+    {
+      "image": "/images/food-menu-4.webp",
+      "name_en": "Sandwiches",
+      "name_ar": "السندوتشات"
+    },
+    {
+      "image": "/images/food-menu-5.webp",
+      "name_en": "Pizza",
+      "name_ar": "البيتزا"
+    },
+    {
+      "image": "/images/food-menu-6.webp",
+      "name_en": "Chicken",
+      "name_ar": "أطباق الدجاج"
+    },
+    {
+      "image": "/images/food-menu-7.webp",
+      "name_en": "Meat & Seafood",
+      "name_ar": "اللحوم والسي فود"
+    }
+  ]
+}

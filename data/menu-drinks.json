@@ -1,0 +1,34 @@
+{
+  "pages": [
+    {
+      "image": "/images/drinks-menu-1.webp",
+      "name_en": "Smoothies",
+      "name_ar": "سموزي"
+    },
+    {
+      "image": "/images/drinks-menu-2.webp",
+      "name_en": "Special Color & Soft Drinks",
+      "name_ar": "سبيشيال كلر وسوفت درينك"
+    },
+    {
+      "image": "/images/drinks-menu-3.webp",
+      "name_en": "Fresh Juices & Cocktails",
+      "name_ar": "عصائر فريش وكوكتيلات"
+    },
+    {
+      "image": "/images/drinks-menu-4.webp",
+      "name_en": "Hot Drinks",
+      "name_ar": "مشروبات ساخنة وهوت شوكليت"
+    },
+    {
+      "image": "/images/drinks-menu-5.webp",
+      "name_en": "Ice Coffee & Frappe",
+      "name_ar": "آيس كوفي وفرابيه"
+    },
+    {
+      "image": "/images/drinks-menu-6.webp",
+      "name_en": "Coffee",
+      "name_ar": "قهوة"
+    }
+  ]
+}
