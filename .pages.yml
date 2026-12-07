@@ -1,0 +1,325 @@
+# Settings for the Ciao Ciao editing dashboard (Pages CMS). Do not change by hand.
+media:
+  input: images
+  output: /images
+ 
+settings:
+  content:
+    merge: true
+ 
+components:
+  bi_string:
+    type: object
+    fields:
+      - name: en
+        label: English
+        type: string
+      - name: ar
+        label: Arabic (عربي)
+        type: string
+  bi_text:
+    type: object
+    fields:
+      - name: en
+        label: English
+        type: text
+      - name: ar
+        label: Arabic (عربي)
+        type: text
+ 
+content:
+  - name: menu_group
+    type: group
+    label: Menu
+    items:
+      - name: food_menu
+        label: Food menu pages
+        type: file
+        path: data/menu-food.json
+        fields:
+          - name: pages
+            label: Food menu pages
+            description: Each row is one page of the menu book. Add, remove or re-order rows. To change prices or items, upload a new photo of that page.
+            type: object
+            list: true
+            fields:
+              - name: image
+                label: Menu page photo
+                description: Tip - use a tall photo about 1000 x 1420 pixels.
+                type: image
+              - name: name_en
+                label: Page name (English)
+                type: string
+              - name: name_ar
+                label: Page name (Arabic)
+                type: string
+      - name: drinks_menu
+        label: Drinks menu pages
+        type: file
+        path: data/menu-drinks.json
+        fields:
+          - name: pages
+            label: Drinks menu pages
+            description: Each row is one page of the drinks menu book. Add, remove or re-order rows. To change prices or items, upload a new photo of that page.
+            type: object
+            list: true
+            fields:
+              - name: image
+                label: Menu page photo
+                description: Tip - use a tall photo about 900 x 1225 pixels.
+                type: image
+              - name: name_en
+                label: Page name (English)
+                type: string
+              - name: name_ar
+                label: Page name (Arabic)
+                type: string
+  - name: photos_group
+    type: group
+    label: Photos
+    items:
+      - name: gallery
+        label: Gallery photos
+        type: file
+        path: data/gallery.json
+        fields:
+          - name: atmosphere
+            label: Atmosphere photos
+            type: image
+            list: true
+          - name: food
+            label: Food photos
+            type: image
+            list: true
+          - name: drinks
+            label: Drinks photos
+            type: image
+            list: true
+          - name: birthdays
+            label: Birthday photos
+            type: image
+            list: true
+          - name: engagements
+            label: Engagement photos
+            type: image
+            list: true
+      - name: main_photos
+        label: Main photos and logo
+        type: file
+        path: data/photos.json
+        fields:
+          - name: logo
+            label: Logo (square)
+            type: image
+          - name: cover
+            label: Blurry background photo at the very top (wide)
+            type: image
+          - name: hero_1
+            label: Scrolling photo 1 (tall)
+            type: image
+          - name: hero_2
+            label: Scrolling photo 2 (very wide)
+            type: image
+          - name: hero_3
+            label: Scrolling photo 3 (wide)
+            type: image
+          - name: hero_4
+            label: Scrolling photo 4 (tall)
+            type: image
+          - name: hero_5
+            label: Scrolling photo 5 (wide)
+            type: image
+          - name: hero_6
+            label: Scrolling photo 6 (tall)
+            type: image
+          - name: about_1
+            label: About section photo 1 (tall)
+            type: image
+          - name: about_2
+            label: About section photo 2 (tall)
+            type: image
+          - name: booking
+            label: Photo next to the booking form (tall)
+            type: image
+  - name: website_text
+    label: Website text (words)
+    type: file
+    path: data/text.json
+    fields:
+      - name: home
+        label: "Home page (top of the website)"
+        type: object
+        fields:
+          - name: h1
+            label: "Main headline (press Enter for a new line)"
+            component: bi_text
+          - name: hs
+            label: "Text under the headline"
+            component: bi_text
+          - name: c1
+            label: "Button 1 text (goes to the menu)"
+            component: bi_string
+          - name: c2
+            label: "Button 2 text (goes to events)"
+            component: bi_string
+          - name: c3
+            label: "Button 3 text (goes to contact)"
+            component: bi_string
+          - name: rate
+            label: "Small link: \"Rate us on Google\""
+            component: bi_string
+      - name: about
+        label: "About section"
+        type: object
+        fields:
+          - name: abh
+            label: "About: heading"
+            component: bi_string
+          - name: abp
+            label: "About: paragraph"
+            component: bi_text
+          - name: open
+            label: "Opening hours line (About section)"
+            component: bi_string
+          - name: p1h
+            label: "Card 1: title"
+            component: bi_string
+          - name: p1
+            label: "Card 1: text"
+            component: bi_text
+          - name: p2h
+            label: "Card 2: title"
+            component: bi_string
+          - name: p2
+            label: "Card 2: text"
+            component: bi_text
+          - name: p3h
+            label: "Card 3: title"
+            component: bi_string
+          - name: p3
+            label: "Card 3: text"
+            component: bi_text
+      - name: menu
+        label: "Menu section (words only; menu photos are in \"Menu\")"
+        type: object
+        fields:
+          - name: mnh
+            label: "Menu: heading"
+            component: bi_string
+          - name: mnp
+            label: "Menu: line under the heading"
+            component: bi_text
+          - name: tf
+            label: "Tab name: Food"
+            component: bi_string
+          - name: td
+            label: "Tab name: Drinks"
+            component: bi_string
+          - name: mnn
+            label: "Note under the menu (service charge, etc.)"
+            component: bi_text
+      - name: events
+        label: "Events section"
+        type: object
+        fields:
+          - name: evh
+            label: "Events: heading"
+            component: bi_string
+          - name: evp
+            label: "Events: line under the heading"
+            component: bi_text
+          - name: bdh
+            label: "Birthday card: title"
+            component: bi_string
+          - name: bdp
+            label: "Birthday card: text"
+            component: bi_text
+          - name: enh
+            label: "Engagement card: title"
+            component: bi_string
+          - name: enp
+            label: "Engagement card: text"
+            component: bi_text
+          - name: evc
+            label: "Booking button text"
+            component: bi_string
+      - name: gallery
+        label: "Gallery section (words only; photos are in \"Gallery\")"
+        type: object
+        fields:
+          - name: gah
+            label: "Gallery: heading"
+            component: bi_string
+          - name: g1
+            label: "Tab name: Atmosphere"
+            component: bi_string
+          - name: g2
+            label: "Tab name: Food"
+            component: bi_string
+          - name: g3
+            label: "Tab name: Drinks"
+            component: bi_string
+          - name: g4
+            label: "Tab name: Birthdays"
+            component: bi_string
+          - name: g5
+            label: "Tab name: Engagements"
+            component: bi_string
+          - name: phb
+            label: "Message shown while Birthdays has no photos"
+            component: bi_text
+          - name: phe
+            label: "Message shown while Engagements has no photos"
+            component: bi_text
+      - name: contact
+        label: "Contact section"
+        type: object
+        fields:
+          - name: cth
+            label: "Contact: heading"
+            component: bi_string
+          - name: ad
+            label: "Address"
+            component: bi_text
+          - name: hr
+            label: "Opening hours (Contact section and footer)"
+            component: bi_text
+          - name: rh
+            label: "Rating box: title"
+            component: bi_string
+          - name: rp
+            label: "Rating box: text"
+            component: bi_text
+          - name: rb
+            label: "Rating box: button text"
+            component: bi_string
+      - name: footer
+        label: "Footer (bottom of the website)"
+        type: object
+        fields:
+          - name: fd
+            label: "Footer: short description"
+            component: bi_text
+  - name: contact_links
+    label: Phone and links
+    type: file
+    path: data/contact.json
+    fields:
+      - name: phone_display
+        label: Phone number shown on the website
+        description: Example - 010 64664999
+        type: string
+      - name: phone_international
+        label: Phone number for the Call and WhatsApp buttons
+        description: Numbers only, with the country code and no + sign. Example - 201064664999
+        type: string
+      - name: facebook_link
+        label: Facebook page link
+        type: string
+      - name: maps_link
+        label: Google Maps link (Get directions button)
+        type: string
+      - name: review_link
+        label: Google review link (Rate us buttons)
+        type: string
+ 
